@@ -1,0 +1,13 @@
+ini string input1 = ""
+
+fid main {
+	wrt::"est ce que tu aimes la BR ?"
+	input1 = inp::"repond pa oui ou non : "
+
+	if input1 ==  "oui" {
+		wrt::"moi aussi stv on se capte"
+	}
+	else {
+		wrt::"tu connais pas se qui est bon...."
+	}
+}
